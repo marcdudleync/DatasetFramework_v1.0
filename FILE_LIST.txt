@@ -1,0 +1,62 @@
+Dataset Framework - Complete File List
+=======================================
+
+Solution Files
+--------------
+DatasetFramework.sln
+README.md
+PROJECT_SUMMARY.md
+.gitignore
+FILE_LIST.txt
+
+DatasetFramework.Core/ (Core Library)
+--------------------------------------
+DatasetFramework.Core.csproj
+
+Abstractions/
+  IEntity.cs
+  IDatasetRepository.cs
+  IDataAdapter.cs
+  IDatasetMapper.cs
+  IStoredProcedureConfiguration.cs
+  IConnectionFactory.cs
+
+Services/
+  BaseDataAdapter.cs
+  DatasetRepository.cs
+
+Models/
+  DatasetFrameworkOptions.cs
+  StoredProcedureConfiguration.cs
+
+Extensions/
+  ServiceCollectionExtensions.cs
+
+DatasetFramework.SqlServer/ (SQL Server Provider)
+--------------------------------------------------
+DatasetFramework.SqlServer.csproj
+SqlServerConnectionFactory.cs
+SqlServerDataAdapter.cs
+
+Extensions/
+  ServiceCollectionExtensions.cs
+
+Example/ (Example Application)
+-------------------------------
+DatasetFramework.Example.csproj
+Program.cs
+database-setup.sql
+
+Entities/
+  Customer.cs
+
+Mappers/
+  CustomerMapper.cs
+
+Configuration/
+  CustomerStoredProcedureConfiguration.cs
+
+Services/
+  CustomerService.cs
+
+Total: 27 source files across 3 projects
